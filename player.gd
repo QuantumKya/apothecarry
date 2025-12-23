@@ -12,7 +12,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("Move Up"): pass
 
 func _draw() -> void:
-	draw_circle($CollisionCheck.target_position, 5, Color.RED);
+	draw_circle($CollisionCheck.position + $CollisionCheck.target_position, 5, Color.RED);
 
 func move(dir):
 	if not $Timer.is_stopped(): return;
